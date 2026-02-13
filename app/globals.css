@@ -105,3 +105,8 @@ a {
     color-scheme: dark;
   }
 }
+
+.container{
+  background-color: purple;
+  height: 100vh;
+}
