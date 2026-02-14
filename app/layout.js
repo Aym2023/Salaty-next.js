@@ -20,26 +20,32 @@ const NavItem = styled.div`
           alignItems: 'center'
 `;
 
-const Link = styled.div`  
-          margin:'20px'
-`;
-
-
+const StyledLink = styled.div` margin: 20px; `;
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={inter.className}>
         <NavItem>
-        <Link href='/' >
+
+        <Link href='/' style={{margin: '20px'}} >
+        <StyledLink>
         Home
+        </StyledLink>
         </Link>
-        <Link href='/time/page'>
+        
+        <Link href='/time' style={{margin: '20px'}} >
+        <StyledLink>
         Time
+        </StyledLink>
         </Link>
-        <Link href='/qibla/page'>
+
+        <Link href='/qibla' style={{margin: '20px'}} >
+        <StyledLink>
         Qibla
+        </StyledLink>
         </Link>
+
           </NavItem>
       {children}
       </body>
