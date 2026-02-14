@@ -1,0 +1,12 @@
+
+.FormRow {
+ font-size: 16px;
+  color: rgb(49, 48, 48);
+  margin-top: 15px;
+  padding: 10px;
+  display: flex;
+  justify-content: start;
+  gap: 15px;
+  border-bottom: 1px solid #ede9e9
+}
+

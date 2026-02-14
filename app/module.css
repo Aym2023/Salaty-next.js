@@ -1,0 +1,12 @@
+.NavItem {   
+  width: '100%';
+  background:'teal';
+  font-size: '30px';
+  display: 'flex';
+  justify-content: 'center';
+  align-items: 'center';        
+}
+
+.StyledLink {
+    margin: 20px; 
+} 

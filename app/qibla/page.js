@@ -1,34 +1,16 @@
- import {useState,  useEffect } from "react";
- import styled from 'styled-components';
-
- import Spinner from "./Spinner";
-// import MyMapComponent from "./MyMapComponent";
+'use client';
+import { useState, useEffect } from 'react';
+import './qibla.module.css';
 
  const Url = 'http://api.aladhan.com/v1/qibla/25.4106386/51.1846025';
 
 
-const FormRow = styled.div`  
- font-size: 16px;
-  color: rgb(49, 48, 48);
-  margin-top: 15px;
-  padding: 10px;
-  display: flex;
-  justify-content: start;
-  gap: 15px;
-  border-bottom: 1px solid #ede9e9
-`;
-
-
-
     function Page() {
     const [findQibla, setFindQibla] = useState([]);
-    const [isLoading, setIsLoading] = useState(false);
     
   useEffect(function() {
     async function fetchQibla() {
        try {
-          setIsLoading(true);
-
          const res = await fetch(Url);
          if(!res) throw new Error('Timing could not been loaded');
 
@@ -41,34 +23,44 @@ const FormRow = styled.div`
        catch (err) {
           console.log('Data Not Found');
         } finally {
-          setIsLoading(false);
        }
       }
      fetchQibla();
 
   }, []);
 
-  if (isLoading) return <Spinner/>;
     
+
+
+  //   async function Page() {
+  //   // perform both fetches in parallel
+  // const findQibla = await 
+  //   fetch(Url).then(res => {
+  //     if (!res.ok) throw new Error('Qibla could not load');
+  //     return res.json();
+  //   });
+
+
+
     return (
         <>
-        <FormRow>
+        <div className='FormRow'>
          Latitude: 
         <span>{findQibla.latitude}</span>
-         </FormRow>
+         </div>
 
-         <FormRow>
+         <div className='FormRow'>
            Longitude: 
           <span>{findQibla.longitude}</span>
-          </FormRow>
+          </div>
 
-         <FormRow>
+         <div className='FormRow'>
           Direction: 
           <span>{findQibla.direction}</span>
-           </FormRow>
+           </div>
            {/* <MyMapComponent /> */}
            </>
         );
 }
 
-export default Qibla;
+export default Page;

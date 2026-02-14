@@ -1,4 +1,4 @@
-import 'module.css';
+import './time.module.css';
 
 
 const Url =

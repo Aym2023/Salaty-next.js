@@ -1,0 +1,27 @@
+ .Container { 
+ background-color:#FFC0CB;
+ height: 100vh;
+ color: white;
+ }
+
+.PrayerName {
+ font-size: 16px;
+  color: rgb(49, 48, 48);
+  margin-top: 15px;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #ede9e9;
+}
+
+.Heading1 {  
+text-align: center;
+}
+
+.Heading3 {
+display:flex;
+flex-direction: row;
+color: rgb(49, 48, 48);
+font-weight: 200;
+gap: 10px;
+}
