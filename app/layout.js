@@ -1,6 +1,5 @@
-import { Inter } from 'next/font/google'
-import './globals.css'
-import Link from 'next/link';
+ import { Inter } from 'next/font/google'
+//  import './globals.css'
 
 
 const inter = Inter({ subsets: ['latin'] });
@@ -14,29 +13,12 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={inter.className}>
-        <div className='NavItem'>
+       {children}
+       </body>
+     </html>
+   )
+ }
 
-        <Link href='/' style={{margin: '20px'}} >
-        <div className='StyledLink'>
-        Home
-        </div>
-        </Link>
-        
-        <Link href='/time' style={{margin: '20px'}} >
-        <div className='StyledLink'>
-        Time
-        </div>
-        </Link>
 
-        <Link href='/qibla' style={{margin: '20px'}} >
-        <div className='StyledLink'>
-        Qibla
-        </div>
-        </Link>
 
-          </div>
-      {children}
-      </body>
-    </html>
-  )
-}
+

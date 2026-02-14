@@ -5,7 +5,7 @@ import './qibla.module.css';
  const Url = 'http://api.aladhan.com/v1/qibla/25.4106386/51.1846025';
 
 
-    function Page() {
+   function Page() {
     const [findQibla, setFindQibla] = useState([]);
     
   useEffect(function() {
@@ -27,20 +27,7 @@ import './qibla.module.css';
       }
      fetchQibla();
 
-  }, []);
-
-    
-
-
-  //   async function Page() {
-  //   // perform both fetches in parallel
-  // const findQibla = await 
-  //   fetch(Url).then(res => {
-  //     if (!res.ok) throw new Error('Qibla could not load');
-  //     return res.json();
-  //   });
-
-
+  }, [])
 
     return (
         <>
